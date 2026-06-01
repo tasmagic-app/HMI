@@ -1,4 +1,11 @@
 /*
+ *                   GNU GENERAL PUBLIC LICENSE
+ *                     Version 3, 29 June 2007
+ *
+ * Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
+ * Everyone is permitted to copy and distribute verbatim copies
+ * of this license document, but changing it is not allowed.
+ * cnc_backend.c — GRBL 1.1 / FluidNC UART Driver
  * lcd_st7920.c — ST7920 Character LCD Driver (Parallel Interface)
  * 
  * Supports: 16x2, 20x4 character displays

@@ -1,4 +1,11 @@
 /*
+ *                   GNU GENERAL PUBLIC LICENSE
+ *                     Version 3, 29 June 2007
+ *
+ * Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
+ * Everyone is permitted to copy and distribute verbatim copies
+ * of this license document, but changing it is not allowed.
+ * 
  * lcd_hd44780_i2c.c — HD44780 Character LCD Driver (I2C via PCF8574)
  * 
  * Supports: 16x2, 20x4 character displays via I2C I/O expander

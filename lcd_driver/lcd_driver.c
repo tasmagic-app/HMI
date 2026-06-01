@@ -1,6 +1,14 @@
 // LCD: HD61830B 240 128 16
 // PINS: LCD_CS=8 LCD_RS=9 LCD_RW=10 LCD_E=11 LCD_RST=13 D0=1 D1=2 D2=3 D3=4 D4=5 D5=6 D6=7 D7=8
 /*
+ *                   GNU GENERAL PUBLIC LICENSE
+ *                     Version 3, 29 June 2007
+ *
+ * Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
+ * Everyone is permitted to copy and distribute verbatim copies
+ * of this license document, but changing it is not allowed.
+ * cnc_backend.c — GRBL 1.1 / FluidNC UART Driver
+ * 
  * lcd_driver.c — LMG7400PLFC Driver Implementation
  * Single CS pin, 240×128, HD61830 controller
  */

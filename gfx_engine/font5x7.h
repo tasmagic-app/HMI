@@ -1,5 +1,13 @@
 #pragma once
 /*
+ *                   GNU GENERAL PUBLIC LICENSE
+ *                     Version 3, 29 June 2007
+ *
+ * Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
+ * Everyone is permitted to copy and distribute verbatim copies
+ * of this license document, but changing it is not allowed.
+ * cnc_backend.c — GRBL 1.1 / FluidNC UART Driver
+ * 
  * font5x7.h - 5×7 pixel ASCII bitmap font (space 0x20 → tilde 0x7E)
  *
  * Each character is 5 bytes wide, 7 pixels tall (LSB = top row).

@@ -1,5 +1,12 @@
 #pragma once
 /*
+ *                   GNU GENERAL PUBLIC LICENSE
+ *                     Version 3, 29 June 2007
+ *
+ * Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
+ * Everyone is permitted to copy and distribute verbatim copies
+ * of this license document, but changing it is not allowed.
+ * cnc_backend.c — GRBL 1.1 / FluidNC UART Driver
  * ui_system.h — HMI State Machine + Icon Grid + All Screens
  * Display: 240 × 128  (16 pages × 240 columns)
  */
